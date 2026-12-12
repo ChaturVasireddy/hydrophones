@@ -1,0 +1,8338 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c9c017b9-86bc-4c61-bcce-fad80f0d0f15")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Amplifier_Operational:OPA206ADR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "OPA206ADR"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "SOIC8_D_TEX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/opa206"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "OPA206ADR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC8_D_TEX SOIC8_D_TEX-M SOIC8_D_TEX-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "OPA206ADR_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -12.7) (xy 33.02 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -12.7) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at 0 0 0)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "-IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "+IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 40.64 -7.62 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Amplifier_Operational:TLV6741DCKR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "TLV6741DCKR"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "DCK5_TEX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv6741"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TLV6741DCKR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DCK5_TEX DCK5_TEX-M DCK5_TEX-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV6741DCKR_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 33.02 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -10.16) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 0 0 0)
+					(length 7.62)
+					(name "+IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MCP33131-05-E_MS_1"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U4"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "MCP33131-05-E/MS"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "MSOP10_MS_MCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "MCP33131-05-E/MS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MCP33131-05-E/MS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MSOP10_MS_MCH MSOP10_MS_MCH-M MSOP10_MS_MCH-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MCP33131-05-E_MS_1_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -15.24)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -15.24) (xy 33.02 -15.24)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -15.24) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 7.62)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "AIN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "AIN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -10.16 180)
+					(length 7.62)
+					(name "CNVST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -7.62 180)
+					(length 7.62)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "DVIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "MCP33131-05-E_MS_1_1_1"
+				(pin power_in line
+					(at 0 -10.16 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+1V8"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+1V8"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+1V8\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+1V8_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+1V8_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 298.45 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04865ae9-bd53-4213-9649-95c2efad9dbe")
+	)
+	(junction
+		(at 167.64 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06abbafa-a3a3-4766-897f-055f32169736")
+	)
+	(junction
+		(at 154.94 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0acb4163-c501-40de-aba8-26673933633f")
+	)
+	(junction
+		(at 285.75 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fb7c046-cd5d-4eb8-823c-41075cc72780")
+	)
+	(junction
+		(at 129.54 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "257a737e-0963-4544-9f6e-08d30d8e300d")
+	)
+	(junction
+		(at 226.06 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f1a00e5-c191-4354-95d6-7538d90d059d")
+	)
+	(junction
+		(at 238.76 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "309efb24-c27f-4869-a298-3d1a5bfe339e")
+	)
+	(junction
+		(at 44.45 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c8d422d-99ea-4306-a08d-b85c108734c4")
+	)
+	(junction
+		(at 298.45 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f88d123-3346-459e-aab4-e74272d20832")
+	)
+	(junction
+		(at 167.64 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e57f8b9-8a50-43a4-a07f-f7bec41d391f")
+	)
+	(junction
+		(at 374.65 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fc834bc-1fa6-4888-aabe-898f11a1c879")
+	)
+	(junction
+		(at 129.54 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58172a2f-1045-46b1-bbb5-4cf1128dcdf7")
+	)
+	(junction
+		(at 321.31 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66b38eec-b016-4e1c-9386-9bc6349f2362")
+	)
+	(junction
+		(at 142.24 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75e42f64-4853-4d96-82cd-9c612cc8e58f")
+	)
+	(junction
+		(at 238.76 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cf38fcc-ba3c-414f-bb97-56d8bedf6702")
+	)
+	(junction
+		(at 311.15 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6b38126-8697-48b8-a038-7be1aaeb8a91")
+	)
+	(junction
+		(at 115.57 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b56abb4d-855f-49c4-bec8-3c16bf93e713")
+	)
+	(junction
+		(at 67.31 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b73bc76c-e7cf-4d17-a9cf-7e9d1d10e516")
+	)
+	(junction
+		(at 154.94 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c59b7cf6-fc63-48bd-a511-6828c5a36a11")
+	)
+	(junction
+		(at 67.31 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d027866c-10b2-43a9-b2cd-5e268831f9bd")
+	)
+	(junction
+		(at 213.36 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6603f70-76db-45a4-bb3d-f7768fedaeee")
+	)
+	(junction
+		(at 226.06 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4c6db92-82a4-4574-914c-7d85038cbc93")
+	)
+	(junction
+		(at 311.15 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc96a649-5ba0-4755-a92a-a564aeccb428")
+	)
+	(wire
+		(pts
+			(xy 210.82 93.98) (xy 213.36 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005cec04-768e-4b43-b5eb-40646958f9fd")
+	)
+	(wire
+		(pts
+			(xy 311.15 69.85) (xy 308.61 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01035a53-d66b-4a6a-ab27-702eb3766056")
+	)
+	(wire
+		(pts
+			(xy 213.36 93.98) (xy 215.9 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "090bc253-19b9-4e94-b630-f0c006de6d0b")
+	)
+	(wire
+		(pts
+			(xy 213.36 104.14) (xy 213.36 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0927b406-7c27-4955-8573-ece2a5df227c")
+	)
+	(wire
+		(pts
+			(xy 298.45 93.98) (xy 311.15 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0e6f60-74df-4675-b423-d76470bd7e0a")
+	)
+	(wire
+		(pts
+			(xy 129.54 40.64) (xy 129.54 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21bff742-380d-4e71-b6d4-ed9d4f731d43")
+	)
+	(wire
+		(pts
+			(xy 316.23 91.44) (xy 321.31 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "251400af-1b94-4fd9-aae5-ed2804439729")
+	)
+	(wire
+		(pts
+			(xy 238.76 69.85) (xy 238.76 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256353b4-7dbd-43d9-b5fc-3a24edb4816b")
+	)
+	(wire
+		(pts
+			(xy 226.06 93.98) (xy 228.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a407237-8285-443e-8d77-cd159c89cbfe")
+	)
+	(wire
+		(pts
+			(xy 167.64 69.85) (xy 167.64 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31104e54-8b09-4093-9066-27647645900e")
+	)
+	(wire
+		(pts
+			(xy 334.01 96.52) (xy 328.93 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31afd0e3-ed72-4d29-9149-e861a33c5419")
+	)
+	(wire
+		(pts
+			(xy 142.24 58.42) (xy 142.24 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c96a0d-8160-49ff-8214-c4ebb0eb02d0")
+	)
+	(wire
+		(pts
+			(xy 139.7 69.85) (xy 142.24 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31fb131f-0f9d-4f1e-b2c9-d2a279687c95")
+	)
+	(wire
+		(pts
+			(xy 238.76 93.98) (xy 238.76 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3456e2fb-ca3b-4d58-9ac0-206b4387c33d")
+	)
+	(wire
+		(pts
+			(xy 67.31 50.8) (xy 67.31 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bd19f95-cc28-41d0-abda-e35bfe575c1b")
+	)
+	(wire
+		(pts
+			(xy 236.22 93.98) (xy 238.76 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3be4c14e-d283-4312-9329-ccee883f27ef")
+	)
+	(wire
+		(pts
+			(xy 300.99 69.85) (xy 298.45 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd68c4c-8e1e-44cd-aaa5-97a7d83aaa9f")
+	)
+	(wire
+		(pts
+			(xy 328.93 96.52) (xy 328.93 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "407dfb15-fe50-4c6c-ac6f-c18f91fe1330")
+	)
+	(wire
+		(pts
+			(xy 222.25 104.14) (xy 213.36 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "428b861b-1bb5-468c-b9c8-d49348f9bc93")
+	)
+	(wire
+		(pts
+			(xy 87.63 50.8) (xy 67.31 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d46e4c-52a7-4627-9f1c-26364207ac4f")
+	)
+	(wire
+		(pts
+			(xy 165.1 96.52) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bf64a06-cbfb-4564-bb90-0f208877e3e1")
+	)
+	(wire
+		(pts
+			(xy 275.59 69.85) (xy 238.76 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57be8ee9-ba7f-44ec-8872-b9563161a395")
+	)
+	(wire
+		(pts
+			(xy 39.37 67.31) (xy 44.45 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d390216-56e9-4b60-b583-0ab143fe00e7")
+	)
+	(wire
+		(pts
+			(xy 311.15 58.42) (xy 311.15 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f1c594c-f077-4859-b1c1-8fbb87cbb74d")
+	)
+	(wire
+		(pts
+			(xy 129.54 69.85) (xy 129.54 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60801d50-d87a-4570-87b4-97eead346c99")
+	)
+	(wire
+		(pts
+			(xy 298.45 91.44) (xy 298.45 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614ef240-5608-41ae-8606-73975ab58d1b")
+	)
+	(wire
+		(pts
+			(xy 154.94 93.98) (xy 167.64 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61be6e81-1bfd-4d18-a17c-dcfe4adcf50f")
+	)
+	(wire
+		(pts
+			(xy 298.45 69.85) (xy 295.91 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6322dbc0-f1c5-430e-9958-60fadcda4fe6")
+	)
+	(wire
+		(pts
+			(xy 285.75 69.85) (xy 283.21 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6685630a-26fa-4821-9ecf-7ab1eed3ed96")
+	)
+	(wire
+		(pts
+			(xy 142.24 69.85) (xy 144.78 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf57421-74d3-4362-af7a-dbe798c20b76")
+	)
+	(wire
+		(pts
+			(xy 111.76 67.31) (xy 115.57 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cd305d0-a18f-4a72-a8af-37eabf779d42")
+	)
+	(wire
+		(pts
+			(xy 334.01 85.09) (xy 334.01 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dc3d19c-ef95-4135-bc92-25472eccef68")
+	)
+	(wire
+		(pts
+			(xy 311.15 93.98) (xy 334.01 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "700ecd61-4cc7-44c2-8d1a-3394d4249e29")
+	)
+	(wire
+		(pts
+			(xy 167.64 93.98) (xy 167.64 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70f008cc-a810-47a7-aba1-7bc826cbac55")
+	)
+	(wire
+		(pts
+			(xy 151.13 58.42) (xy 142.24 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "873ff351-182e-4452-a53e-65fe76d78d38")
+	)
+	(wire
+		(pts
+			(xy 288.29 69.85) (xy 285.75 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "944ff666-e541-4c2a-bc3c-964fbe694aba")
+	)
+	(wire
+		(pts
+			(xy 321.31 91.44) (xy 321.31 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95ed5da9-1449-4b9c-a6e5-94d43c242fd4")
+	)
+	(wire
+		(pts
+			(xy 226.06 72.39) (xy 226.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a2d7d2c-1b6e-4f02-82cc-15fdb39e3ea5")
+	)
+	(wire
+		(pts
+			(xy 152.4 69.85) (xy 154.94 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df09df0-803e-437a-8a7d-00239d2c7892")
+	)
+	(wire
+		(pts
+			(xy 57.15 67.31) (xy 67.31 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a54fdaf8-4bdd-423a-9387-7154c2c1d3e8")
+	)
+	(wire
+		(pts
+			(xy 308.61 96.52) (xy 298.45 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab048ebc-272f-4da0-8d30-95ea72658e90")
+	)
+	(wire
+		(pts
+			(xy 389.89 91.44) (xy 389.89 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad6ffe77-ba60-4cba-8221-526dd9610183")
+	)
+	(wire
+		(pts
+			(xy 44.45 67.31) (xy 49.53 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad79d456-6e15-4926-bca4-2fde0acd30de")
+	)
+	(wire
+		(pts
+			(xy 115.57 67.31) (xy 120.65 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b317de50-e737-4383-991d-3e397d9d1e63")
+	)
+	(wire
+		(pts
+			(xy 95.25 40.64) (xy 129.54 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9efc8bc-5147-4844-bcaa-4fb1f688d7f2")
+	)
+	(wire
+		(pts
+			(xy 311.15 93.98) (xy 311.15 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb5ced5d-c83c-4d26-8c29-f3f6ffc2771a")
+	)
+	(wire
+		(pts
+			(xy 236.22 67.31) (xy 226.06 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bde381a7-b826-4876-bcd8-fddbafc4b5cb")
+	)
+	(wire
+		(pts
+			(xy 334.01 91.44) (xy 321.31 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf801968-5728-4512-b55e-0bbfc46d562e")
+	)
+	(wire
+		(pts
+			(xy 238.76 104.14) (xy 229.87 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e5d6d6-6002-4485-b29b-fd2e41dabc7f")
+	)
+	(wire
+		(pts
+			(xy 154.94 69.85) (xy 157.48 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccbdfaac-f8e3-4e84-8c2e-604967ad1243")
+	)
+	(wire
+		(pts
+			(xy 111.76 69.85) (xy 129.54 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccf9402e-9c99-4420-a9ee-ef2b04d7886f")
+	)
+	(wire
+		(pts
+			(xy 67.31 67.31) (xy 71.12 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0dae564-1948-47b3-9e3b-9b4ee244fdf1")
+	)
+	(wire
+		(pts
+			(xy 167.64 93.98) (xy 203.2 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55b11b7-b8f1-4dd2-a686-19bb6df65323")
+	)
+	(wire
+		(pts
+			(xy 167.64 58.42) (xy 158.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e74ee8-b25f-4ec4-abf6-ef93755070ca")
+	)
+	(wire
+		(pts
+			(xy 223.52 93.98) (xy 226.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de6cc4f4-99e2-48da-9eec-357fc50fe9a7")
+	)
+	(wire
+		(pts
+			(xy 374.65 88.9) (xy 382.27 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de875ed2-4642-4be1-aa2b-193a7b416cec")
+	)
+	(wire
+		(pts
+			(xy 132.08 69.85) (xy 129.54 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e323c4b3-7bc9-41d0-9727-c34e5d129d02")
+	)
+	(wire
+		(pts
+			(xy 285.75 69.85) (xy 285.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d2de80-7dc8-4249-baf6-446edc649cee")
+	)
+	(wire
+		(pts
+			(xy 87.63 40.64) (xy 67.31 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88aef65-4662-4bec-a810-f9a515c28101")
+	)
+	(wire
+		(pts
+			(xy 67.31 40.64) (xy 67.31 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec03ef0f-6037-4e47-80f0-f5104a0adfb7")
+	)
+	(wire
+		(pts
+			(xy 165.1 69.85) (xy 167.64 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec0ce693-68c2-4dd7-8fac-9cab9cb3dbc8")
+	)
+	(wire
+		(pts
+			(xy 302.26 58.42) (xy 311.15 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edf0f775-4ba3-4f86-8f42-5f798dbddb4c")
+	)
+	(wire
+		(pts
+			(xy 226.06 69.85) (xy 238.76 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f34656e0-a621-4d29-bfd0-4bdb8891044c")
+	)
+	(wire
+		(pts
+			(xy 374.65 91.44) (xy 389.89 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5cfc604-58a7-4400-8475-27196e039ba0")
+	)
+	(wire
+		(pts
+			(xy 95.25 50.8) (xy 129.54 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f747eb7c-cb52-4161-b6fd-e8f8be9540d5")
+	)
+	(wire
+		(pts
+			(xy 285.75 58.42) (xy 294.64 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc459f74-7bea-40c3-bf4e-5854e99515c5")
+	)
+	(wire
+		(pts
+			(xy 154.94 69.85) (xy 154.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffc4a9e8-a0f7-4ce2-afda-b746f8e51571")
+	)
+	(global_label "VREF_2V5"
+		(shape input)
+		(at 71.12 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ccc32f6-e15a-40cf-99f2-963b164af6f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.0634 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VREF_2V5"
+		(shape input)
+		(at 257.81 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "20f5d00c-a3d0-4124-a591-313cabb28a55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 245.7534 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CNVST"
+		(shape input)
+		(at 374.65 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23d7d0e9-b87a-4836-a47c-2fe286174f7d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 383.5014 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCLK"
+		(shape input)
+		(at 374.65 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25ad9692-5888-4e8e-8b6e-28371fa7e1ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 382.4128 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VREF_2V5"
+		(shape input)
+		(at 185.42 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4311d068-ee40-4d6d-8c80-6d3ae6877a12")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.3634 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VREF_5V"
+		(shape input)
+		(at 334.01 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77c24b88-cf89-4f3b-837b-73ab747c1857")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 323.1629 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VREF_2V5"
+		(shape input)
+		(at 114.3 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8847e465-2bb6-4db1-b146-7d4b0615e3b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.2434 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(hierarchical_label "SDO"
+		(shape input)
+		(at 374.65 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5068cd4f-d35e-4199-8371-36f44b7189cd")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04d9a80d-9e82-411b-b859-e13a7b99fe77")
+		(property "Reference" "#PWR09"
+			(at 185.42 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61f82e88-5507-4a7f-918e-5d271ee30433")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR079")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3 93.98 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f786d2f-74f9-4850-bfba-21e613eb5f14")
+		(property "Reference" "#PWR06"
+			(at 114.3 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9490cb33-5c6f-446b-b293-2b59211d9b77")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR098")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR073")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR06")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TLV6741DCKR")
+		(at 257.81 96.52 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27c91920-d1f5-4094-98aa-8921b62bc900")
+		(property "Reference" "U6"
+			(at 278.13 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TLV6741DCKR"
+			(at 278.13 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 257.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv6741"
+			(at 257.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2710a5e-d9cb-488b-9fa6-394770bb6506")
+		)
+		(pin "4"
+			(uuid "bc472485-b820-4db7-86b7-6f55b0f332c6")
+		)
+		(pin "1"
+			(uuid "67b68df7-2022-460c-9cd4-d75e1c9311f8")
+		)
+		(pin "3"
+			(uuid "ff9bf6c7-9821-4347-9f4c-77889a6732cd")
+		)
+		(pin "5"
+			(uuid "81453f04-b3d5-4b75-bff8-cfb1d3515a39")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "U23")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "U18")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "U6")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 334.01 77.47 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f06aafa-2775-4869-98a0-8c0b2969720a")
+		(property "Reference" "#PWR04"
+			(at 334.01 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 334.01 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 334.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 334.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f126f17a-46ba-4e3f-9c6a-6d5d556fe71a")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR090")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR04")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TLV6741DCKR")
+		(at 114.3 96.52 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ffac353-35af-4954-a527-50c8c083ae60")
+		(property "Reference" "U1"
+			(at 134.62 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TLV6741DCKR"
+			(at 134.62 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 114.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv6741"
+			(at 114.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f5156e59-d237-4b0c-8a77-cf475c785098")
+		)
+		(pin "5"
+			(uuid "76ef1f25-a282-4a32-887b-2918216d4a5d")
+		)
+		(pin "4"
+			(uuid "dbfdb3cb-1193-4e8f-9c42-a0501c87e0df")
+		)
+		(pin "2"
+			(uuid "9626c97d-e736-4204-b740-124a5ef95672")
+		)
+		(pin "1"
+			(uuid "1d6c3c90-8570-4696-9b7c-88cc02128c17")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "U21")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "U16")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "U1")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 142.24 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "314e5735-8072-456f-a1b9-493661e8931a")
+		(property "Reference" "R4"
+			(at 144.78 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.28k"
+			(at 144.78 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 140.462 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd278c35-977f-4691-b743-d28a0e27a3b6")
+		)
+		(pin "2"
+			(uuid "1a9157aa-61e4-442f-a4f4-7d77128534a6")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R39")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R28")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R4")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31852b1d-f003-44b6-8bc5-c47acb33e8c2")
+		(property "Reference" "#PWR07"
+			(at 142.24 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 142.24 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df436480-cbea-4eeb-b4f6-c37d121b26a6")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR076")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 382.27 81.28 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3750517b-c74d-4e47-956c-f0cd62cd22c7")
+		(property "Reference" "#PWR025"
+			(at 382.27 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 382.27 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 382.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 382.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f8e41ff-3167-4ade-b870-8bf88b7c822a")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0118")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR093")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR025")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.06 63.5 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39497a3f-6571-4858-ae93-922849aa0a39")
+		(property "Reference" "C11"
+			(at 229.87 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 229.87 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 225.0948 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 226.06 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "519a23de-e74b-410c-bffd-2a417c463031")
+		)
+		(pin "2"
+			(uuid "772a7340-52d0-468d-b7b7-f5527fedc43e")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C58")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C44")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C11")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 285.75 73.66 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a1f9ffb-dac3-447e-80d1-5a8830f037c1")
+		(property "Reference" "C7"
+			(at 291.084 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "71.5n"
+			(at 294.386 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 284.7848 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 285.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7aba4885-2d13-4bc8-a8e3-45912bbe6332")
+		)
+		(pin "2"
+			(uuid "bb2a5da7-d29a-42b3-802a-26cd0586bc8e")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C60")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C46")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C7")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "MCP33131-05-E_MS_1")
+		(lib_id "Analog_ADC:MCP33131-05-E_MS")
+		(at 334.01 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43ef2c73-7f8d-420f-8a64-b7abee0d61e9")
+		(property "Reference" "U4"
+			(at 354.33 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "MCP33131-05-E/MS"
+			(at 354.33 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+			(at 334.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "MCP33131-05-E/MS"
+			(at 334.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 334.01 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "d1213f56-e33a-4880-82c0-d5a82a3fc071")
+		)
+		(pin "6"
+			(uuid "b32f93fb-f670-4374-8a55-4315b998e788")
+		)
+		(pin "5"
+			(uuid "ad4ddbbf-3f5d-4c07-a218-d0c4295b7d8d")
+		)
+		(pin "10"
+			(uuid "c52c48f2-8b0c-479d-8946-40974218bf9e")
+		)
+		(pin "4"
+			(uuid "bc1b2995-817e-4518-b9c3-619e7bef365a")
+		)
+		(pin "3"
+			(uuid "1be138cf-a9d9-4f90-9461-750f3babf1cb")
+		)
+		(pin "2"
+			(uuid "dbc8b3fa-5cd9-40d5-9829-76fde0a905f7")
+		)
+		(pin "1"
+			(uuid "5a7894bc-2df1-4b94-8392-0cda33996883")
+		)
+		(pin "9"
+			(uuid "96ccdfc7-9722-475b-ac89-3e70e160fd17")
+		)
+		(pin "8"
+			(uuid "2c897719-d90e-4b95-982a-ec0f075c3f52")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "U24")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "U19")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "U4")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 34.29 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "448abac3-e2d7-450b-a369-a7b8fd1edd7f")
+		(property "Reference" "#PWR05"
+			(at 34.29 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 34.29 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 34.29 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce3bcd55-a860-4e56-9421-6069ff3d59a1")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR095")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR070")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR05")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 34.29 67.31 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45ad9707-9b7e-4dc2-a85b-1bf9b0c63ef2")
+		(property "Reference" "J1"
+			(at 30.48 68.8733 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 30.48 66.3333 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 34.29 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 34.29 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "03d7e396-3d42-4cf6-9852-98adbc98227b")
+		)
+		(pin "1"
+			(uuid "bb59cb4f-0f1a-4df3-98cd-ea1a7ea4c70e")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "J4")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "J3")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "J1")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 316.23 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "492a3633-f288-491d-87bc-f121646b85ec")
+		(property "Reference" "#PWR026"
+			(at 316.23 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 316.23 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 316.23 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97fe20b1-d2c8-4f47-8b34-07a930a4af7a")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR087")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR026")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 120.65 63.5 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ed4ffe9-aa0e-496e-8d80-7afc98beb7e5")
+		(property "Reference" "C12"
+			(at 124.46 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 124.46 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 119.6848 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 120.65 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23ef1057-3470-44c4-8478-b695491f2b14")
+		)
+		(pin "2"
+			(uuid "ec444fc7-97a4-4ca5-b195-e46db5d5e5d0")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C52")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C38")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C12")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 232.41 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ee3e55f-9360-495d-b1dd-e83eb21d733c")
+		(property "Reference" "C6"
+			(at 232.41 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1n"
+			(at 232.41 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 236.22 93.0148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "558c4bb4-c846-47ae-9f04-a7770bedb8a1")
+		)
+		(pin "2"
+			(uuid "46b2857e-ef17-4571-825e-aeb821f95a40")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C59")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C45")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C6")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4fe38301-1fa9-4a18-b6ff-6375a868dc3e")
+		(property "Reference" "R2"
+			(at 53.34 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 53.34 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 53.34 69.088 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d889414b-95a5-435a-89e1-df2005d230e6")
+		)
+		(pin "1"
+			(uuid "c4d810ec-f218-4816-a483-3dcc708029b2")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R37")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R26")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 154.94 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58136ee0-e287-4713-a08c-f5530354355e")
+		(property "Reference" "C4"
+			(at 154.94 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.67n"
+			(at 154.94 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 158.75 57.4548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97beec1c-ded2-43e9-bd33-6026d15ebfbf")
+		)
+		(pin "2"
+			(uuid "62a952b8-954d-440e-8014-d71e3d205047")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C55")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C41")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59555c26-d390-43d1-aee3-cf01a71c13b9")
+		(property "Reference" "#PWR015"
+			(at 154.94 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b8cb62d-d5e5-4247-80cb-41a1a5bf12e4")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR077")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR015")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 334.01 81.28 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f9c3ba4-f6f4-4b62-b024-3553f8857a1e")
+		(property "Reference" "CT1"
+			(at 326.136 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u"
+			(at 326.136 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
+			(at 333.0448 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 334.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ae7cdf87-a3db-47e7-9b0a-ae0ddf14ec0e")
+		)
+		(pin "1"
+			(uuid "a55b99af-6417-461f-903c-fb1f35975b7c")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "CT4")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "CT3")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "CT1")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "CT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V8")
+		(at 321.31 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "610ece9d-da3f-41ae-b774-4d074ab49bde")
+		(property "Reference" "#PWR039"
+			(at 321.31 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 320.802 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 321.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V8\""
+			(at 321.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6a1a277-c436-492c-867d-55f6f6c0eda4")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR088")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR039")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6490bf55-5e15-4c4f-874a-85fc5b3b5f6d")
+		(property "Reference" "R8"
+			(at 226.06 98.806 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.8k"
+			(at 226.06 101.346 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 226.06 105.918 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 226.06 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "950cefca-6da8-43dd-bba4-25be681487f2")
+		)
+		(pin "1"
+			(uuid "48658a38-f76d-4ac0-8692-e2b9b8fb3616")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R43")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R32")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R8")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 161.29 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66fc8198-191f-4006-a3ae-c18a13aab536")
+		(property "Reference" "R5"
+			(at 161.29 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "19.6k"
+			(at 161.29 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 161.29 71.628 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 161.29 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0761ea33-8508-481b-8051-7ffff99e6c3d")
+		)
+		(pin "2"
+			(uuid "1968f9f1-33ef-4c96-bbfe-0ac7aa5a7d98")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R40")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R29")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 279.4 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "674aa0b7-c789-4a4c-aebf-453e7f67879d")
+		(property "Reference" "R9"
+			(at 279.4 64.262 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "357"
+			(at 279.4 66.802 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 279.4 71.628 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 279.4 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "59e39a89-6691-4ef6-bcbb-91afea741af5")
+		)
+		(pin "1"
+			(uuid "3f347dfd-0b69-4cc8-9d36-3997e96204f3")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R44")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R33")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R9")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 44.45 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68e20b3a-0d2e-48fb-bbd2-bb1c9403ef9f")
+		(property "Reference" "R3"
+			(at 46.99 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 46.99 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 42.672 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 44.45 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a49b4c93-4940-41df-aed3-20dbe68fdd9f")
+		)
+		(pin "1"
+			(uuid "d3fef53a-8e58-43dd-a135-ab49dcdf9bfd")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R36")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R25")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 382.27 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a25210f-89d4-4715-a9e0-14d20544f48f")
+		(property "Reference" "C21"
+			(at 388.112 82.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 388.112 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 383.2352 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 382.27 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1dd6407-e787-4123-963f-fb4a32aa0aa1")
+		)
+		(pin "2"
+			(uuid "eaafa7a4-832e-46f8-beb6-7398b41dc378")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C64")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C50")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C21")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 298.45 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "774f4e76-c9b1-476f-b820-fe5d49f57d5b")
+		(property "Reference" "R11"
+			(at 298.45 52.832 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "357"
+			(at 298.45 55.372 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 298.45 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 298.45 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "66b3fc82-8436-403c-a2e0-90584d60ac14")
+		)
+		(pin "1"
+			(uuid "3f1df39a-ab08-4370-896d-7f07fa12322c")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R46")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R35")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R11")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 298.45 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a995e34-23a2-4791-808d-f3a693908a6c")
+		(property "Reference" "C10"
+			(at 302.26 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 302.26 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 297.4848 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 298.45 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b1df026-7b4b-4363-aa70-2353ed66791a")
+		)
+		(pin "2"
+			(uuid "e5f08180-28ec-4a41-8a02-883e38c55231")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C61")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C47")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C10")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 148.59 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c565dd3-c2ef-4699-af74-df5defdf2a5a")
+		(property "Reference" "C3"
+			(at 148.59 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.57n"
+			(at 148.59 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 152.4 68.8848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 148.59 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8f152b04-4918-427b-97ce-62e3f43644ac")
+		)
+		(pin "1"
+			(uuid "be94f1d5-dec1-433f-8bb7-4e08c2203acc")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C54")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C40")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C3")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 328.93 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7fda5d36-f016-44bb-bf13-199b6415c58e")
+		(property "Reference" "#PWR020"
+			(at 328.93 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 328.93 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 328.93 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 328.93 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "048819fc-a628-4341-8590-1f56c6ef4ede")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR089")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR020")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "822f7206-0bfa-4f4c-b9f0-7d6e93a68b68")
+		(property "Reference" "#PWR03"
+			(at 71.12 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "395fd106-d3ca-4059-ac44-2e63bb958cb3")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR097")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR072")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR03")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TLV6741DCKR")
+		(at 185.42 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "825dd2be-e7f1-4534-a1d4-9e3987a7d333")
+		(property "Reference" "U5"
+			(at 205.74 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TLV6741DCKR"
+			(at 205.74 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv6741"
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9ae8522d-35ca-4dcc-afb5-cdbc66852bf3")
+		)
+		(pin "1"
+			(uuid "6f4a891f-c69b-4e35-8041-0fa8c318ac1b")
+		)
+		(pin "5"
+			(uuid "47c72ffb-1af6-4428-baa9-f3b2d30a3660")
+		)
+		(pin "3"
+			(uuid "7fe80b47-12e8-46b7-ad7d-e4ccdad301bb")
+		)
+		(pin "4"
+			(uuid "0952a9cc-62b8-4c96-aa70-ce855e9afd91")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "U22")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "U17")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "U5")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 304.8 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "840269ce-6df6-472e-b1db-0d3be6c357f0")
+		(property "Reference" "C8"
+			(at 304.8 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1n"
+			(at 304.8 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 308.61 68.8848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 304.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2388c5ec-05fc-4f9a-a69f-8068fe5b6320")
+		)
+		(pin "2"
+			(uuid "3aa7bb34-52fe-494f-92e1-eec3fe77abfa")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C62")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C48")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C8")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 285.75 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88027119-09ec-4f8f-af47-92a36a1969fc")
+		(property "Reference" "#PWR013"
+			(at 285.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 285.75 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 285.75 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 285.75 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cb06a19-f15a-46a5-9721-cdb169405fde")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR084")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 59.69 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93218b49-b5bc-4f82-baf4-00048f7e1575")
+		(property "Reference" "#PWR019"
+			(at 120.65 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8da05e7a-da5b-4f5c-8191-6ae7380bf209")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR075")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR019")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 86.36 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a310d74f-88f0-4b91-8f27-9ed3b36efd96")
+		(property "Reference" "#PWR010"
+			(at 213.36 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96008009-d094-471b-8e85-dd2f891dbfdd")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR080")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a49a79fe-5e94-46cf-9fda-be47a2af264f")
+		(property "Reference" "R1"
+			(at 91.44 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10M"
+			(at 91.44 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 91.44 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d956ef2-f021-464c-afaf-4d438c6e384c")
+		)
+		(pin "2"
+			(uuid "cf6453c8-8068-411c-a53b-ee360435cefc")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R38")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 154.94 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6bdd22b-e5a8-472c-9823-068e1e3db3c9")
+		(property "Reference" "C9"
+			(at 158.75 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 158.75 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 153.9748 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 154.94 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52524d7a-e0c3-4a72-afdd-f9ac5ccbb64d")
+		)
+		(pin "2"
+			(uuid "46e7eebd-214c-4d7a-9ad1-929cabe47dfa")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C56")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C42")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C9")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 207.01 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3faba0c-d7e8-4d10-993c-425263f41ff2")
+		(property "Reference" "R6"
+			(at 207.01 97.282 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.8k"
+			(at 207.01 99.822 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 207.01 95.758 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "35f1bf10-4603-4640-8136-7fc3281dde16")
+		)
+		(pin "1"
+			(uuid "f51655ee-ec04-4337-983e-b16f198c42b4")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R41")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R30")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 292.1 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6986920-9224-420b-9021-c8aed0f98020")
+		(property "Reference" "R10"
+			(at 292.1 64.262 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "261"
+			(at 292.1 66.802 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 292.1 71.628 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 292.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "309cfe5f-fe3a-471e-8b97-d0686f2acf34")
+		)
+		(pin "1"
+			(uuid "c0f5d929-6012-4ecc-b75d-7c610091ceb8")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R45")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R34")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R10")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA206ADR")
+		(at 71.12 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6baadfd-baee-474a-aa33-1852ff65f696")
+		(property "Reference" "U2"
+			(at 91.44 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "OPA206ADR"
+			(at 91.44 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/opa206"
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "80774f45-62e3-4e9d-84fe-f844f1104808")
+		)
+		(pin "7"
+			(uuid "796ae7ed-dfae-4e49-9d7c-26315144ef72")
+		)
+		(pin "6"
+			(uuid "75f482f8-bcea-4d32-9df3-f3225a40e32c")
+		)
+		(pin "5"
+			(uuid "06a9e87a-0495-44d7-9dd0-2922706cb2c8")
+		)
+		(pin "4"
+			(uuid "a09b89cf-371a-40ac-82bf-b796a3f7b54c")
+		)
+		(pin "3"
+			(uuid "ae31d232-3386-4011-98bd-6e92405593d0")
+		)
+		(pin "2"
+			(uuid "e746ad1e-1ea3-478f-9143-4e894b550970")
+		)
+		(pin "1"
+			(uuid "0f5b354a-b379-4fce-a3d0-ddb2f6aae604")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "U20")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "U15")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "U2")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 135.89 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c853d10a-1f0a-47c6-8cb3-2cdeee77d67e")
+		(property "Reference" "C2"
+			(at 135.89 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.67n"
+			(at 135.89 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 139.7 68.8848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 135.89 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b8ffa068-c7ee-45f4-bf4f-463d8bc78f8a")
+		)
+		(pin "1"
+			(uuid "5d789ff4-b0f6-4a14-983a-66a3f898dfed")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C53")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C39")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c96838a3-2ecb-4694-95c5-9dea6f108cc7")
+		(property "Reference" "#PWR01"
+			(at 44.45 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87d7edd8-c248-45a3-98c9-61b2b0af7b22")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR096")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR071")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR01")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 165.1 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdcd48c5-bbdf-4767-9827-5089269cef49")
+		(property "Reference" "#PWR08"
+			(at 165.1 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 165.1 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 165.1 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d32c6480-8179-4830-8865-7a6f30149b26")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR078")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 389.89 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0dcf7e1-81cd-43e8-abb5-b2998e9f70d1")
+		(property "Reference" "#PWR022"
+			(at 389.89 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 389.89 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 389.89 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 389.89 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 389.89 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c41b599-f771-44d3-bb1e-f60201338e4d")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0119")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR094")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR022")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 59.69 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d25bb107-5ec2-4c8c-8a5b-9db42100b773")
+		(property "Reference" "#PWR017"
+			(at 226.06 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 226.06 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3688fde9-10a9-458c-88ad-f305d2a14787")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR081")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR017")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 115.57 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d85f5342-20a1-4ae7-8ee0-dcdc967984ea")
+		(property "Reference" "#PWR02"
+			(at 115.57 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 115.57 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 115.57 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a325f786-872f-40e0-95b6-9baa151caffa")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR099")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR074")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR02")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 257.81 93.98 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de1288a5-df7b-48d3-aaca-114a23d90f77")
+		(property "Reference" "#PWR012"
+			(at 257.81 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.81 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bce7ddef-c571-4c14-9fd5-184d0346dca3")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR083")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 316.23 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dfec6a0c-229a-4267-b37f-4568cec22944")
+		(property "Reference" "C23"
+			(at 322.834 82.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u"
+			(at 322.834 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 317.1952 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 316.23 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b62a9bd8-f580-4230-ab1b-668b6dd67064")
+		)
+		(pin "2"
+			(uuid "b1b21e98-3a95-48dd-b956-4cfd05d5268f")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C63")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C49")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C23")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 213.36 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1663a11-acec-4f13-9bc0-0bb1a51476c5")
+		(property "Reference" "C5"
+			(at 217.17 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.02n"
+			(at 217.17 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 214.3252 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 213.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1099e059-fa43-4c0b-9076-6b6884e782d2")
+		)
+		(pin "2"
+			(uuid "c10996eb-358b-4222-bbe8-18c7e6ee146c")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C57")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C43")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 219.71 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec863df4-e1f9-4f49-8845-9ecea48c618c")
+		(property "Reference" "R7"
+			(at 219.71 97.536 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.74k"
+			(at 219.71 100.076 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 219.71 95.758 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 219.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8c129260-62b2-495f-9a0d-aa7189e72293")
+		)
+		(pin "1"
+			(uuid "dce651a3-97f1-4219-a41b-de20969b1dd7")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "R42")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "R31")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "R7")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 374.65 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ecfd4391-fb59-4653-88e8-c5a396db3455")
+		(property "Reference" "#PWR021"
+			(at 374.65 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 374.65 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 374.65 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 374.65 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 374.65 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4642ab07-364d-4333-8317-c250b393c6e3")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR092")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR021")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 308.61 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3d48bd7-4abc-42d7-9a73-fd3fe4ddba33")
+		(property "Reference" "#PWR014"
+			(at 308.61 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 308.61 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 308.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 308.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ab8f58d-64f9-4569-99d5-2796852dd679")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR086")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 298.45 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f596c157-8616-4cf9-b0dc-056b5ab2bcc3")
+		(property "Reference" "#PWR016"
+			(at 298.45 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 298.45 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 298.45 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 298.45 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1654bc77-2dac-452a-8284-af702f3384bb")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR085")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 334.01 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8637fe3-6226-4976-bfae-3390a5e6a798")
+		(property "Reference" "#PWR011"
+			(at 334.01 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 334.01 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 334.01 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 334.01 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38e5b6b7-5e3f-4946-a635-c53b47037983")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR091")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 236.22 67.31 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9b42521-2a04-4186-8bfa-c4b3d1337086")
+		(property "Reference" "#PWR018"
+			(at 236.22 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 236.22 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ed1caf8-9eb2-4161-9a4d-f23260c12806")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 91.44 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa32ecd7-f1a7-4685-92cd-c37ffa3ee168")
+		(property "Reference" "C1"
+			(at 91.44 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22p"
+			(at 91.44 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 95.25 39.6748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 91.44 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3997dc0-e0b2-4a26-9356-665b66faee5d")
+		)
+		(pin "2"
+			(uuid "f67f3400-b56f-4133-9975-171d91a33fd1")
+		)
+		(instances
+			(project "HydrohponesDAQ"
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/273f8f50-2122-4d37-a261-6c0a03214d9f"
+					(reference "C51")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/3ebd0244-877e-4d57-a7a4-1e6d26643d8c"
+					(reference "C37")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/d9f54257-5c34-484f-8751-685c6a487fc1"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/da60002a-de62-4258-a7ce-9200929797ab/dc562a4a-3056-49f2-9d2d-b7f164674e74"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
