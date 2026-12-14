@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="hydrophone_app" location="C:/Users/chatu/Documents/hydrophones/zynqSOC/hydrophones_vitis_workspace/hydrophone_app" platform="C:/Users/chatu/Documents/hydrophones/zynqSOC/hydrophones_vitis_workspace/hydrophone_platform/export/hydrophone_platform/hydrophone_platform.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="hydrophone_app_system" sysConfig="hydrophone_platform" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="61bf20c76273409a2643ead76b852019">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1897061879">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.536611548" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>
